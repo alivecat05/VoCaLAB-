@@ -1,0 +1,1602 @@
+{
+  "01": [
+    {
+      "reason": "两个模型接近，适度增大抑制来测试弱残留，保持咬字。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 48,
+          "focus": 79,
+          "isolation": 54,
+          "artifacts": 65,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "第一轮能量稳定，保留清晰主轴并微调弱声尾音。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 46,
+          "focus": 100,
+          "isolation": 45,
+          "artifacts": 65,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "02": [
+    {
+      "reason": "模型接近，中等强度清理，避免削弱辅音。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 92,
+          "isolation": 37,
+          "artifacts": 80,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "首轮局部改善，保留聚焦并略减抑制力度测试自然度。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 100,
+          "isolation": 30,
+          "artifacts": 76,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "03": [
+    {
+      "reason": "两个模型接近，适度增大抑制来测试弱残留，保持咬字。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 46,
+          "focus": 100,
+          "isolation": 49,
+          "artifacts": 74,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "上一轮衰减过强或收益很小，减少模型分歧抑制，检查主声完整度。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 100,
+          "isolation": 29,
+          "artifacts": 72,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "04": [
+    {
+      "reason": "两个模型接近，适度增大抑制来测试弱残留，保持咬字。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 75,
+          "isolation": 58,
+          "artifacts": 85,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "上一轮衰减过强或收益很小，减少模型分歧抑制，检查主声完整度。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 90,
+          "isolation": 24,
+          "artifacts": 85,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "05": [
+    {
+      "reason": "侧向能量较强，锁定主轴避免左右声道抵消，轻压模型分歧。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 48,
+          "focus": 100,
+          "isolation": 58,
+          "artifacts": 82,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "第一轮能量稳定，保留清晰主轴并微调弱声尾音。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 44,
+          "focus": 100,
+          "isolation": 47,
+          "artifacts": 85,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "06": [
+    {
+      "reason": "两个模型接近，适度增大抑制来测试弱残留，保持咬字。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 47,
+          "focus": 77,
+          "isolation": 52,
+          "artifacts": 75,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "上一轮衰减过强或收益很小，减少模型分歧抑制，检查主声完整度。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 96,
+          "isolation": 30,
+          "artifacts": 75,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "07": [
+    {
+      "reason": "模型分歧较大，限制弱支持频带，检查是否损及主音。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 51,
+          "focus": 74,
+          "isolation": 65,
+          "artifacts": 76,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "上一轮衰减过强或收益很小，减少模型分歧抑制，检查主声完整度。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 46,
+          "focus": 91,
+          "isolation": 26,
+          "artifacts": 76,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "08": [
+    {
+      "reason": "两个模型接近，适度增大抑制来测试弱残留，保持咬字。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 47,
+          "focus": 78,
+          "isolation": 56,
+          "artifacts": 82,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "上一轮衰减过强或收益很小，减少模型分歧抑制，检查主声完整度。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 95,
+          "isolation": 29,
+          "artifacts": 82,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "09": [
+    {
+      "reason": "模型分歧较大，限制弱支持频带，检查是否损及主音。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 51,
+          "focus": 100,
+          "isolation": 68,
+          "artifacts": 76,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "第一轮能量稳定，保留清晰主轴并微调弱声尾音。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 48,
+          "focus": 100,
+          "isolation": 48,
+          "artifacts": 79,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "10": [
+    {
+      "reason": "模型分歧较大，限制弱支持频带，检查是否损及主音。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 49,
+          "focus": 73,
+          "isolation": 58,
+          "artifacts": 76,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "上一轮衰减过强或收益很小，减少模型分歧抑制，检查主声完整度。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 95,
+          "isolation": 31,
+          "artifacts": 76,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "11": [
+    {
+      "reason": "两个模型接近，适度增大抑制来测试弱残留，保持咬字。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 72,
+          "isolation": 49,
+          "artifacts": 70,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "第一轮能量稳定，保留清晰主轴并微调弱声尾音。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 98,
+          "isolation": 37,
+          "artifacts": 68,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "12": [
+    {
+      "reason": "主声偏移或残留风险略高，增加跟踪权重，并核对干扰与字音损失。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 98,
+          "isolation": 51,
+          "artifacts": 80,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "首轮局部改善，保留聚焦并略减抑制力度测试自然度。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 100,
+          "isolation": 40,
+          "artifacts": 80,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "13": [
+    {
+      "reason": "模型接近，中等强度清理，避免削弱辅音。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 91,
+          "isolation": 32,
+          "artifacts": 74,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "首轮局部改善，保留聚焦并略减抑制力度测试自然度。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 100,
+          "isolation": 27,
+          "artifacts": 74,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "14": [
+    {
+      "reason": "侧向能量较强，锁定主轴避免左右声道抵消，轻压模型分歧。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 100,
+          "isolation": 51,
+          "artifacts": 80,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "上一轮衰减过强或收益很小，减少模型分歧抑制，检查主声完整度。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 100,
+          "isolation": 32,
+          "artifacts": 76,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "15": [
+    {
+      "reason": "模型分歧较大，限制弱支持频带，检查是否损及主音。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 40,
+          "focus": 84,
+          "isolation": 64,
+          "artifacts": 76,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "第一轮能量稳定，保留清晰主轴并微调弱声尾音。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 41,
+          "focus": 100,
+          "isolation": 57,
+          "artifacts": 76,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "16": [
+    {
+      "reason": "两个模型接近，适度增大抑制来测试弱残留，保持咬字。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 44,
+          "focus": 73,
+          "isolation": 57,
+          "artifacts": 75,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "上一轮衰减过强或收益很小，减少模型分歧抑制，检查主声完整度。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 89,
+          "isolation": 28,
+          "artifacts": 75,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "17": [
+    {
+      "reason": "两个模型接近，适度增大抑制来测试弱残留，保持咬字。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 46,
+          "focus": 62,
+          "isolation": 51,
+          "artifacts": 76,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "上一轮衰减过强或收益很小，减少模型分歧抑制，检查主声完整度。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 65,
+          "isolation": 24,
+          "artifacts": 75,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "18": [
+    {
+      "reason": "模型分歧较大，限制弱支持频带，检查是否损及主音。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 49,
+          "focus": 84,
+          "isolation": 66,
+          "artifacts": 81,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "第一轮能量稳定，保留清晰主轴并微调弱声尾音。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 46,
+          "focus": 100,
+          "isolation": 54,
+          "artifacts": 80,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "19": [
+    {
+      "reason": "侧向能量较强，锁定主轴避免左右声道抵消，轻压模型分歧。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 100,
+          "isolation": 49,
+          "artifacts": 75,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "上一轮衰减过强或收益很小，减少模型分歧抑制，检查主声完整度。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 100,
+          "isolation": 31,
+          "artifacts": 75,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "20": [
+    {
+      "reason": "模型分歧较大，限制弱支持频带，检查是否损及主音。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 49,
+          "focus": 100,
+          "isolation": 62,
+          "artifacts": 84,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "第一轮能量稳定，保留清晰主轴并微调弱声尾音。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 47,
+          "focus": 100,
+          "isolation": 51,
+          "artifacts": 92,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "21": [
+    {
+      "reason": "两个模型接近，适度增大抑制来测试弱残留，保持咬字。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 75,
+          "isolation": 59,
+          "artifacts": 75,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "上一轮衰减过强或收益很小，减少模型分歧抑制，检查主声完整度。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 92,
+          "isolation": 29,
+          "artifacts": 75,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "22": [
+    {
+      "reason": "模型高度一致，基本保留双模型混合，略减不必要的频带清理并加强人声定位。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 99,
+          "isolation": 35,
+          "artifacts": 80,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "上一轮未出现断续，进一步聚焦主轴，轻调泄漏抑制，保护段落的自然气声。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 100,
+          "isolation": 29,
+          "artifacts": 80,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "23": [
+    {
+      "reason": "侧向能量较强，锁定主轴避免左右声道抵消，轻压模型分歧。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 100,
+          "isolation": 56,
+          "artifacts": 76,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "上一轮衰减过强或收益很小，减少模型分歧抑制，检查主声完整度。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 100,
+          "isolation": 31,
+          "artifacts": 75,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "24": [
+    {
+      "reason": "模型高度一致，基本保留双模型混合，略减不必要的频带清理并加强人声定位。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 85,
+          "isolation": 32,
+          "artifacts": 76,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "上一轮未出现断续，进一步聚焦主轴，轻调泄漏抑制，保护段落的自然气声。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 99,
+          "isolation": 29,
+          "artifacts": 76,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "25": [
+    {
+      "reason": "第二模型输出很弱，主要依赖第一模型并收敛到两者有共识的频带。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 29,
+          "focus": 100,
+          "isolation": 78,
+          "artifacts": 76,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "第一轮有明显声压损失或断续风险，恢复接近原始混合比例，优先保护弱声。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 40,
+          "focus": 99,
+          "isolation": 65,
+          "artifacts": 70,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "26": [
+    {
+      "reason": "模型高度一致，基本保留双模型混合，略减不必要的频带清理并加强人声定位。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 86,
+          "isolation": 34,
+          "artifacts": 76,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "上一轮未出现断续，进一步聚焦主轴，轻调泄漏抑制，保护段落的自然气声。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 100,
+          "isolation": 29,
+          "artifacts": 76,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "27": [
+    {
+      "reason": "模型共识相对弱，测试稍强的抑制，检查对声像和尾音的影响。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 47,
+          "focus": 94,
+          "isolation": 52,
+          "artifacts": 81,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "上一轮未出现断续，进一步聚焦主轴，轻调泄漏抑制，保护段落的自然气声。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 100,
+          "isolation": 43,
+          "artifacts": 81,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "28": [
+    {
+      "reason": "第二模型输出很弱，主要依赖第一模型并收敛到两者有共识的频带。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 35,
+          "focus": 81,
+          "isolation": 72,
+          "artifacts": 88,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "第一轮有明显声压损失或断续风险，恢复接近原始混合比例，优先保护弱声。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 43,
+          "focus": 96,
+          "isolation": 59,
+          "artifacts": 82,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "29": [
+    {
+      "reason": "侧向能量较强，锁定主轴避免左右声道抵消，轻压模型分歧。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 100,
+          "isolation": 66,
+          "artifacts": 92,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "第一轮能量稳定，保留清晰主轴并微调弱声尾音。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 44,
+          "focus": 100,
+          "isolation": 58,
+          "artifacts": 91,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "30": [
+    {
+      "reason": "模型高度一致，基本保留双模型混合，略减不必要的频带清理并加强人声定位。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 46,
+          "focus": 90,
+          "isolation": 38,
+          "artifacts": 83,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "上一轮未出现断续，进一步聚焦主轴，轻调泄漏抑制，保护段落的自然气声。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 100,
+          "isolation": 33,
+          "artifacts": 83,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "31": [
+    {
+      "reason": "主声偏移或残留风险略高，增加跟踪权重，并核对干扰与字音损失。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 47,
+          "focus": 98,
+          "isolation": 48,
+          "artifacts": 76,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "上一轮无改善，保留偏移相位，回调模型混合和清理强度。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 100,
+          "isolation": 27,
+          "artifacts": 76,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "32": [
+    {
+      "reason": "两个模型接近，适度增大抑制来测试弱残留，保持咬字。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 47,
+          "focus": 76,
+          "isolation": 50,
+          "artifacts": 80,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "第一轮能量稳定，保留清晰主轴并微调弱声尾音。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 100,
+          "isolation": 43,
+          "artifacts": 85,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "33": [
+    {
+      "reason": "主声偏移或残留风险略高，增加跟踪权重，并核对干扰与字音损失。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 100,
+          "isolation": 42,
+          "artifacts": 85,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "上一轮无改善，保留偏移相位，回调模型混合和清理强度。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 100,
+          "isolation": 25,
+          "artifacts": 78,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "34": [
+    {
+      "reason": "模型接近，中等强度清理，避免削弱辅音。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 100,
+          "isolation": 39,
+          "artifacts": 76,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "上一轮无改善，保留偏移相位，回调模型混合和清理强度。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 100,
+          "isolation": 27,
+          "artifacts": 76,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "35": [
+    {
+      "reason": "模型接近，中等强度清理，避免削弱辅音。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 85,
+          "isolation": 33,
+          "artifacts": 84,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "首轮局部改善，保留聚焦并略减抑制力度测试自然度。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 100,
+          "isolation": 29,
+          "artifacts": 80,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "36": [
+    {
+      "reason": "模型高度一致，基本保留双模型混合，略减不必要的频带清理并加强人声定位。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 89,
+          "isolation": 35,
+          "artifacts": 75,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "上一轮未出现断续，进一步聚焦主轴，轻调泄漏抑制，保护段落的自然气声。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 100,
+          "isolation": 31,
+          "artifacts": 75,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "37": [
+    {
+      "reason": "第二模型输出很弱，主要依赖第一模型并收敛到两者有共识的频带。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 36,
+          "focus": 100,
+          "isolation": 74,
+          "artifacts": 81,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "第一轮有明显声压损失或断续风险，恢复接近原始混合比例，优先保护弱声。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 42,
+          "focus": 100,
+          "isolation": 53,
+          "artifacts": 82,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "38": [
+    {
+      "reason": "模型分歧较大，限制弱支持频带，检查是否损及主音。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 51,
+          "focus": 77,
+          "isolation": 63,
+          "artifacts": 76,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "上一轮衰减过强或收益很小，减少模型分歧抑制，检查主声完整度。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 84,
+          "isolation": 29,
+          "artifacts": 72,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "39": [
+    {
+      "reason": "模型共识相对弱，测试稍强的抑制，检查对声像和尾音的影响。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 48,
+          "focus": 99,
+          "isolation": 56,
+          "artifacts": 75,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "第一轮额外抑制没有改善，回调抑制和模型比例。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 44,
+          "focus": 100,
+          "isolation": 31,
+          "artifacts": 75,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "40": [
+    {
+      "reason": "侧向能量较强，锁定主轴避免左右声道抵消，轻压模型分歧。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 46,
+          "focus": 100,
+          "isolation": 55,
+          "artifacts": 75,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "第一轮能量稳定，保留清晰主轴并微调弱声尾音。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 100,
+          "isolation": 41,
+          "artifacts": 75,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "41": [
+    {
+      "reason": "模型共识相对弱，测试稍强的抑制，检查对声像和尾音的影响。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 48,
+          "focus": 100,
+          "isolation": 57,
+          "artifacts": 78,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "上一轮未出现断续，进一步聚焦主轴，轻调泄漏抑制，保护段落的自然气声。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 47,
+          "focus": 100,
+          "isolation": 43,
+          "artifacts": 78,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "42": [
+    {
+      "reason": "模型共识相对弱，测试稍强的抑制，检查对声像和尾音的影响。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 42,
+          "focus": 98,
+          "isolation": 62,
+          "artifacts": 84,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "上一轮未出现断续，进一步聚焦主轴，轻调泄漏抑制，保护段落的自然气声。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 40,
+          "focus": 100,
+          "isolation": 72,
+          "artifacts": 86,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "43": [
+    {
+      "reason": "模型高度一致，基本保留双模型混合，略减不必要的频带清理并加强人声定位。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 93,
+          "isolation": 36,
+          "artifacts": 80,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "上一轮未出现断续，进一步聚焦主轴，轻调泄漏抑制，保护段落的自然气声。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 100,
+          "isolation": 29,
+          "artifacts": 80,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "44": [
+    {
+      "reason": "模型高度一致，基本保留双模型混合，略减不必要的频带清理并加强人声定位。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 46,
+          "focus": 91,
+          "isolation": 39,
+          "artifacts": 76,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "上一轮未出现断续，进一步聚焦主轴，轻调泄漏抑制，保护段落的自然气声。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 100,
+          "isolation": 34,
+          "artifacts": 76,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "45": [
+    {
+      "reason": "模型高度一致，基本保留双模型混合，略减不必要的频带清理并加强人声定位。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 86,
+          "isolation": 32,
+          "artifacts": 76,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "上一轮未出现断续，进一步聚焦主轴，轻调泄漏抑制，保护段落的自然气声。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 100,
+          "isolation": 28,
+          "artifacts": 76,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "46": [
+    {
+      "reason": "模型高度一致，基本保留双模型混合，略减不必要的频带清理并加强人声定位。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 47,
+          "focus": 96,
+          "isolation": 43,
+          "artifacts": 76,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "第一轮额外抑制没有改善，回调抑制和模型比例。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 100,
+          "isolation": 32,
+          "artifacts": 76,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "47": [
+    {
+      "reason": "模型高度一致，基本保留双模型混合，略减不必要的频带清理并加强人声定位。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 94,
+          "isolation": 38,
+          "artifacts": 76,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "上一轮未出现断续，进一步聚焦主轴，轻调泄漏抑制，保护段落的自然气声。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 100,
+          "isolation": 31,
+          "artifacts": 76,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "48": [
+    {
+      "reason": "两个模型接近，适度增大抑制来测试弱残留，保持咬字。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 47,
+          "focus": 77,
+          "isolation": 51,
+          "artifacts": 76,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "第一轮能量稳定，保留清晰主轴并微调弱声尾音。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 46,
+          "focus": 100,
+          "isolation": 46,
+          "artifacts": 76,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "49": [
+    {
+      "reason": "模型高度一致，基本保留双模型混合，略减不必要的频带清理并加强人声定位。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 46,
+          "focus": 86,
+          "isolation": 33,
+          "artifacts": 76,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "上一轮未出现断续，进一步聚焦主轴，轻调泄漏抑制，保护段落的自然气声。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 91,
+          "isolation": 25,
+          "artifacts": 76,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ],
+  "50": [
+    {
+      "reason": "主声偏移或残留风险略高，增加跟踪权重，并核对干扰与字音损失。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 47,
+          "focus": 88,
+          "isolation": 48,
+          "artifacts": 76,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    },
+    {
+      "reason": "上一轮无改善，保留偏移相位，回调模型混合和清理强度。",
+      "edits": [
+        {
+          "first": 0,
+          "last": 0,
+          "demucs": 45,
+          "focus": 94,
+          "isolation": 29,
+          "artifacts": 76,
+          "dry": 0,
+          "speech": 0
+        }
+      ]
+    }
+  ]
+}
